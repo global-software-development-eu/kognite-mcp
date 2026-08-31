@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Kognite": {
+      "url": "https://mcp.kognite.dev/t/YOUR_API_KEY",
+      "type": "streamable-http"
+    }
+  }
+}
